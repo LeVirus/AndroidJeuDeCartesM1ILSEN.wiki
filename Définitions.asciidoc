@@ -1,0 +1,28 @@
+Les 3 principaux types d'IA par apprentissage sont:
+-L'apprentissage supervisé,
+-L'apprentissage non supervisé,
+-L'apprentissage par renforcement.
+
+APPRENTISSAGE PAR RENFORCEMENT.
+
+Le principe est que cet apprentissage se fait à partir du gain d'expérience.
+On définit un état en fonction du déroulement des tours précédents. Cet état va déterminer, via l'expérience précédemment acquise, quelle est la décision optimale. Si le programme ne contient pas (ou trop peu) de données sur l'état courant, il prend aléatoirement une décision et mémorisera le résultat pour les utilisations futures.
+Un système de note; basé sur des récompenses et des pénalités; est donc mis en place.
+La notation est faite non pas sur des états ponctuels mais au cours du temps.
+Les facteurs de pertinence sont :
+-le nombre d'exemples;
+-le nombre et la qualité des attributs,
+-le pourcentage de données renseignées,
+-le bruit (la non-pertinence du jeu des opposants).
+
+Objectifs:
+Trouver une méthode d'apprentissage rapide.
+
+APPRENTISSAGE SUPERVISE:
+
+Méthode permettant d'apprendre à partir d'une base de données d'apprentissage.
+Cette BDD est représenté sous la forme d'une fonction avec X et Y comme variables.
+
+APPRENTISSAGE NON-SUPERVISE:
+
+Méthode à base d'un jeu de données hétérogenes en sous groupe.
