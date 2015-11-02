@@ -28,9 +28,19 @@ APPRENTISSAGE NON-SUPERVISE:
 Méthode à base d'un jeu de données hétérogenes en sous groupe.
 
 APPRENTISSAGE EN LIGNE:
+(source:: https://tel.archives-ouvertes.fr/tel-00845655/)
+
+Objectif: acquisition automatisée de capacités pour la prise de décisions en milieu complexe et
+incertain.
+
+Il s'agit d'apprendre une loi d'action "par l'expérience", c'est à dire à partir de l'observation des échecs ou succès résultants des prises de décision passées. 
 
 2 types :
--incrémentale
--à un seul niveau
+-incrémentale,
+-à un seul niveau,
 Il s'agit d'un vaste ensemble de techniques capables de construire des modèles prédictifs à partir d'observations passées. 
-L'un des gros avantages de ce concept est sa grande réactivité. 
+L'un des gros avantages de ce concept est sa grande réactivité, même en cas de gros volume de données.
+Possibilité d'adaptation aux nouvelles contraintes du flux de données.
+1er niveau méthode incrémentale de résumé.
+2ème niveau méthode utilise les résumés de faible taille, issus du premier niveau.
+ 
