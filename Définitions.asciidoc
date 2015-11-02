@@ -26,3 +26,11 @@ Cette BDD est représenté sous la forme d'une fonction avec X et Y comme variab
 APPRENTISSAGE NON-SUPERVISE:
 
 Méthode à base d'un jeu de données hétérogenes en sous groupe.
+
+APPRENTISSAGE EN LIGNE:
+
+2 types :
+-incrémentale
+-à un seul niveau
+Il s'agit d'un vaste ensemble de techniques capables de construire des modèles prédictifs à partir d'observations passées. 
+L'un des gros avantages de ce concept est sa grande réactivité. 
