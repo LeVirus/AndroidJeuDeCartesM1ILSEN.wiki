@@ -27,6 +27,14 @@ APPRENTISSAGE NON-SUPERVISE:
 
 Méthode à base d'un jeu de données hétérogenes en sous groupe.
 
+
+
+ERREUR QUADRATIQUE (ou carré moyen des erreurs)
+(source::http://www.statsoft.fr/concepts-statistiques/glossaire/e/erreur-quadratique.html)
+Il s'agit de la moyenne arithmétique des carrés des écarts entre les prévisions et les observations.
+Pour calculer l'erreur quadratique moyenne RMS (root mean square), les erreurs individuelles sont tout d'abord élevées au carré, puis additionnées les unes aux autres. On divise ensuite le résultat obtenu par le nombre total d'erreurs individuelles, puis on en prend la racine carrée. Cette erreur nous donne une mesure synthétique de l'erreur globale dans une seule valeur.
+
+
 APPRENTISSAGE EN LIGNE:
 (source:: https://tel.archives-ouvertes.fr/tel-00845655/)
 
@@ -35,12 +43,18 @@ incertain.
 
 Il s'agit d'apprendre une loi d'action "par l'expérience", c'est à dire à partir de l'observation des échecs ou succès résultants des prises de décision passées. 
 
-2 types :
--incrémentale,
--à un seul niveau,
-Il s'agit d'un vaste ensemble de techniques capables de construire des modèles prédictifs à partir d'observations passées. 
 L'un des gros avantages de ce concept est sa grande réactivité, même en cas de gros volume de données.
 Possibilité d'adaptation aux nouvelles contraintes du flux de données.
-1er niveau méthode incrémentale de résumé.
-2ème niveau méthode utilise les résumés de faible taille, issus du premier niveau.
- 
+La fonction de traitement des données ne change pas même en cas de modification du jeu de données.
+
+Corrections effectuées sur chaque poids du jeu de données à chaque époque.
+Correction en fonction de l'erreur quadratique de chaque poids.
+Nécessite la permutation de l'ordre de traitement à chaque époque.
+Avantage de cette méthode : Plus rapide que son homologue batch mais moins stable.
+
+
+APPRENTISSAGE BATCH(hors ligne)
+
+Correction en fonction de l'erreur quadratique moyenne.
+Calcul de l'erreur sur l'ensemble du jeu de données une seule fois par époque.
+Avantage de cette méthode : stabilité.
