@@ -63,11 +63,11 @@ II) Contraintes.
 
 2.1) Coûts.
 
-
+Le logiciel sera développé avec des outils gratuits.
 
 2.2) Délais.
 
-
+Le projet devra être rendu à la fin de l'année universitaire 2015/2016.
 
 2.3) Autres.
 
@@ -76,6 +76,11 @@ II) Contraintes.
 III) Déroulement du projet
 
 3.1 ) Planification
+
+Premier semestre: Réalisation du cahier des charges.
+Expérimentation et choix des outils de developpement android en fonction des objectifs.
+Etude des algorithme à utiliser pour satisfaire les objectifs.
+Deuxième semestre: Implémentation et test du logiciel.
 
 3.1.1) Installation des outils pour le developpement
 
@@ -89,13 +94,7 @@ III) Déroulement du projet
 3.1.2) Documentation UML
 
 
-
-
-
-
 3.1.4) Développement du logiciel réel.
-
-
 
 3.1.5) Mise en place de la procédure d'installation du logiciel.
  
@@ -103,18 +102,10 @@ III) Déroulement du projet
 
 
 
-
-
 3.1.8) Génération de la documentation
-
-
-
 
 
 IV) Fonction du logiciel .
 
 
-
-
-V) Glossaire.
 
