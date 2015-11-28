@@ -71,7 +71,7 @@ Le projet devra être rendu à la fin de l'année universitaire 2015/2016.
 
 2.3) Autres.
 
-
+La plateforme JDK sera utilisé pour le développement, le moteur du jeu sera développé en c++ à l'aide du module prévu à cet effet.
 
 III) Déroulement du projet
 
@@ -80,6 +80,7 @@ III) Déroulement du projet
 Premier semestre: Réalisation du cahier des charges.
 Expérimentation et choix des outils de developpement android en fonction des objectifs.
 Etude des algorithme à utiliser pour satisfaire les objectifs.
+Livraison de la documentation (voir ci-dessous).
 Deuxième semestre: Implémentation et test du logiciel.
 
 3.1.1) Installation des outils pour le developpement
