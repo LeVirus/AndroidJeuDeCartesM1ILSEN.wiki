@@ -61,11 +61,10 @@ La solution consistera à prédéfinir les tailles d'écran les plus utilisés v
 Pour la partie algorithmique des bibliothèques java seront utilisées pour aider à appliquer l'IA par apprentissage.
 Pour parvenir à réaliser ce type d'apprentissage il est nécessaire de définir des états, afin d'aider l'IA à identifier des situations similaires passées, et ainsi jouer de la meilleure façon possible.
 L'IA commencera par jouer mal et progressera au fil du temps.
-Ces expériences seront stockés via une structure de données, l'IA viendra identifier les similitude d'un état existants, si ce dernier existe. Dans le cas contraire il ajoutera la situation dans la structure de données et y inserera toutes les connaissances qu'il possedera à ce moment là.
+Ces expériences seront stockés via une structure de données, l'IA viendra identifier les similitude d'un état existants, si ce dernier existe. Dans le cas contraire il ajoutera la situation dans la structure de données et y inserera toutes les connaissances qu'elle possedera à ce moment là. 
 
 
 
-1.3) Critères d'acceptabilité du produit.
 
 
 
@@ -75,7 +74,6 @@ II) Contraintes.
 2.1) Coûts.
 
 Le logiciel sera développé avec des outils gratuits.
-Le logiciel devra être supporté par un smartphone android.
 
 2.2) Délais.
 
@@ -83,7 +81,8 @@ Le projet devra être rendu à la fin de l'année universitaire 2015/2016.
 
 2.3) Autres.
 
-La plateforme JDK sera utilisé pour le développement, le moteur du jeu sera développé en c++ à l'aide du module prévu à cet effet.
+La plateforme SDK sera utilisé pour le développement, le moteur du jeu sera développé en c++ à l'aide du module prévu à cet effet.
+Le logiciel devra être supporté par un smartphone android.
 
 III) Déroulement du projet
 
