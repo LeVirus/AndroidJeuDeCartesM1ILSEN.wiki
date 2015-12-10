@@ -52,6 +52,8 @@ Le projet "Jeu de cartes pour Android" a été initié en septembre 2015, il se 
 
 L'objectif de ce projet est de réaliser un jeu de cartes (choisi par le groupe d'étudiants), pour la plateforme Android. Le jeu devra comporter une Intelligence Artificielle par apprentissage. Concernant les aspects techniques le logiciel devra pouvoir s'adapter à n'importe quelle taille d'écran. Le moteur du jeu sera réalisé par les étudiants.
 
+Le jeu choisis par le groupe d'étudiant est "la dame de pique".
+
 Le logiciel sera codé avec l'IDE* SDK d'android et en java le langage principal d'android.
 Le module NDK* permettra de coder certaines parties du logiciel en c++ afin d'obtenir de meilleures performances pour les parties qui en auront besoin.
 La partie graphique se fera à l'aide de fichier xml et d'images matricielle(jpeg, png), le format d'image se choisira en fonction du besoin de transparence.
@@ -63,8 +65,9 @@ Pour parvenir à réaliser ce type d'apprentissage il est nécessaire de défini
 L'IA commencera par jouer mal et progressera au fil du temps.
 Ces expériences seront stockés via une structure de données, l'IA viendra identifier les similitude d'un état existants, si ce dernier existe. Dans le cas contraire il ajoutera la situation dans la structure de données et y inserera toutes les connaissances qu'elle possedera à ce moment là. 
 
+1.3)Bibliographie.
 
-
+Le site openclassrooms fournis une base de documentation pour le fonctionnement et le  developpement sous android.
 
 
 
