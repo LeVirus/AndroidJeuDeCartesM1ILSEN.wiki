@@ -12,7 +12,10 @@ Thread:
 
 Texture:
 
-Fichier xml
+Fichier xml:
+
+IDE:
+
 
 1)Moteur de jeu.
 
@@ -62,4 +65,6 @@ Lorsque le joueur doit choisir les cartes à jouer, l'interface va griser les ca
 
 A la fin de chaque tour l'application afficher les 4 cartes jouées et va demander à l'utilisateur d'appuyer sur la bouton valider afin de continuer le jeu. Cela pour que le joueur puisse regarder les cartes qui ont été jouées durant le tour.
 A la fin de la partie un compte rendu est affiché au joueur.
+
+Le développement de l'application s'est fait à l'aide de l'IDE* Android studio
 
