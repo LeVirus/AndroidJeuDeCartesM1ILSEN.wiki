@@ -1,21 +1,29 @@
 0)Définitions.
 
-layouts:
+Activité:
+Élément de base lors du développement d'application Android, cela représente un écran sur lequel on peut afficher divers éléments graphiques.
+
+Layouts:
+Eléments essentiels lors de la programmation d'application Android, ils servent à structurer les éléments graphiques présents dans une activité. Il en existe différentes sortes, le choix est fait en fonction du besoin.
 
 RelativeLayout:
-
-Activité:
+Il s'agit d'un layout dont les éléments se comportent en fonction des autres éléments présents dans le layout,
+utile quand l'application doit supporter plusieurs tailles d'écran.
 
 Toast:
+Élément visuel servant à afficher un message temporairement, et indépendamment des éléments graphiques présents dans l'activité courante.
 
 Thread:
+Outil de développement permettant de faire tourner une tache en arrière plan, en plus de la tache principalle.
 
 Texture:
+Image rassemblant plusieurs éléments d'affichage d'image. Utilisé afin de limiter l'utilisation de ressources
 
 Fichier xml:
+Fichier servant a structurer des données a l'aide d'un langage a balise(xml).
 
 IDE:
-
+Environnement de développement intégré. Comporte tous mes outils nécessaires au développement logiciel.
 
 1)Moteur de jeu.
 
